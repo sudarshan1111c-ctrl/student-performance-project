@@ -1,0 +1,2 @@
+student performance analysis
+This project anlyze student attendance and examination marks.
